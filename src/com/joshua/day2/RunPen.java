@@ -5,8 +5,15 @@ public class RunPen {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		Pen joshuaPen= new Pen();
+		joshuaPen.color="Orange";
+		joshuaPen.ink=40;
 		joshuaPen.isWriting();
-		joshuaPen.notWriting();
+		
+		Pen joshuaPen2= new Pen();
+		joshuaPen2.color="Pink";
+		joshuaPen2.ink=50;
+		joshuaPen2.isWriting();
+		
 	}
 
 }
