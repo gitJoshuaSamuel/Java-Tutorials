@@ -17,5 +17,10 @@ public class Pen {
 		writing=false;
 	}
 	
+	public int printmessage(int a, int b) {
+		int c = a+b;
+		return c;
+	}
+	
 	
 }

@@ -5,6 +5,10 @@ public class login {
 	private String username;
 	private String password;
 	
+	public login() {
+		System.out.println("The constructor is running");
+	}
+	
 	//methods
 	public String getUsername() {
 		return username;
